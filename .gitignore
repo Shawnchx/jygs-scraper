@@ -1,0 +1,73 @@
+# 个人账号配置
+config.py
+jygs_cookies.json
+releases/jygs_cookies.json
+
+# 旧版本脚本（含硬编码账号）
+jygs_scraper.py
+jygs_scraper_v7_fixed.py
+jygs_scraper_v7_1_fixed.py
+jygs_scraper_v7_2_fixed.py
+jygs_scraper_v7_3_fixed.py
+jygs_scraper_v7_4_fixed.py
+jygs_scraper_v7_5_clean.py.bak
+jygs_scraper输出.py
+releases/jygs_scraper_v4_final.py
+releases/jygs_scraper_v5.py
+releases/jygs_scraper_v6.py
+releases/jygs_scraper_v7_1_fixed.py
+
+# 调试/探测脚本
+probe_datepicker.py
+probe_login.py
+inspect_html.py
+inspect_html2.py
+list_funcs.py
+check_sections.py
+test_key.py
+verify_format.py
+verify_gbk.py
+verify_v3.py
+verify_v4.py
+verify_v5.py
+verify_v6.py
+verify_v7.py
+
+# 启动脚本（旧版本）
+run.bat
+run.ps1
+run_v5.bat
+run_v5.ps1
+run_v6.bat
+run_v7_fixed.bat
+run_v7_1_fixed.bat
+run_v7_2_fixed.bat
+run_v7_3_fixed.bat
+run_v7_4_fixed.bat
+
+# 输出数据
+output/
+releases/output/
+2026/
+
+# 截图
+*.png
+*.html
+
+# 生成数据
+*.csv
+*.dat
+*.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 发布构建
+releases/
+releases/*.spec
+releases/hook_playwright_browsers.py
+
+# 系统文件
+battery-report.html
